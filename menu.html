@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — BIBOS Restaurant & Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Mulish:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="menu.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-name">BIBOS</span>
+        <span class="nav__logo-sub">Restaurant & Café</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">Our Story</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <a href="index.html#reserve" class="btn btn--outline-gold">Reserve a Table</a>
+      <button class="nav__burger" id="burger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html" onclick="closeMobile()">Home</a></li>
+      <li><a href="index.html#about" onclick="closeMobile()">Our Story</a></li>
+      <li><a href="index.html#contact" onclick="closeMobile()">Contact</a></li>
+      <li><a href="index.html#reserve" class="btn btn--gold" onclick="closeMobile()">Reserve a Table</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <header class="menu-hero">
+    <div class="menu-hero__bg"></div>
+    <div class="menu-hero__content">
+      <p class="eyebrow mono">Full Menu</p>
+      <h1 class="menu-hero__title">Our Menu</h1>
+      <p class="menu-hero__sub">Every item crafted with care — from the first espresso to the last dessert.</p>
+      <div class="menu-hero__meta mono">
+        <span>Open 24 Hours</span>
+        <span class="dot">·</span>
+        <span>Waslet Dahshur, Sheikh Zayed</span>
+        <span class="dot">·</span>
+        <a href="tel:+201011551565">010 1155 1565</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CATEGORY QUICK-NAV -->
+  <div class="cat-nav" id="catNav">
+    <div class="cat-nav__inner">
+      <a href="#pasta-pizza" class="cat-nav__link active">
+        <span class="cat-nav__icon">🍕</span>
+        <span>Pasta & Pizza</span>
+      </a>
+      <a href="#main-courses" class="cat-nav__link">
+        <span class="cat-nav__icon">🥩</span>
+        <span>Main Courses</span>
+      </a>
+      <a href="#burgers" class="cat-nav__link">
+        <span class="cat-nav__icon">🍔</span>
+        <span>Burgers</span>
+      </a>
+      <a href="#breakfast" class="cat-nav__link">
+        <span class="cat-nav__icon">🥗</span>
+        <span>Breakfast & Sandwiches</span>
+      </a>
+      <a href="#soups-salads" class="cat-nav__link">
+        <span class="cat-nav__icon">🥣</span>
+        <span>Soups & Salads</span>
+      </a>
+      <a href="#coffee" class="cat-nav__link">
+        <span class="cat-nav__icon">☕</span>
+        <span>Coffee</span>
+      </a>
+      <a href="#juices" class="cat-nav__link">
+        <span class="cat-nav__icon">🍹</span>
+        <span>Juices & Cocktails</span>
+      </a>
+      <a href="#drinks-desserts" class="cat-nav__link">
+        <span class="cat-nav__icon">🍰</span>
+        <span>Drinks & Desserts</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- MENU BODY -->
+  <main class="menu-body">
+
+    <!-- ── PASTA & PIZZA ─────────────────── -->
+    <section class="menu-section" id="pasta-pizza">
+      <div class="section-head">
+        <div class="section-head__icon">🍕</div>
+        <div>
+          <h2 class="section-head__title">Pasta & Pizza</h2>
+          <p class="section-head__sub mono">From Roman classics to BIBOS originals</p>
+        </div>
+      </div>
+
+      <div class="items-grid">
+        <div class="item-col">
+          <div class="item"><span class="item__name">Arabiata</span><span class="item__dots"></span><span class="item__price">149<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Bolognese</span><span class="item__dots"></span><span class="item__price">199<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Chilli Boss</span><span class="item__dots"></span><span class="item__price">239<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Negresco</span><span class="item__dots"></span><span class="item__price">219<sup>.95</sup></span></div>
+          <div class="item item--signature"><span class="item__name">Alfredo Bibo's <span class="item__badge">Signature</span></span><span class="item__dots"></span><span class="item__price">229<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Pink Strips</span><span class="item__dots"></span><span class="item__price">329<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Shrimp Pasta</span><span class="item__dots"></span><span class="item__price">319<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Miami</span><span class="item__dots"></span><span class="item__price">249<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Crispy Mac Cheetos <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">249<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Margherita</span><span class="item__dots"></span><span class="item__price">199<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Vegetarian</span><span class="item__dots"></span><span class="item__price">209<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item"><span class="item__name">Mix Cheese</span><span class="item__dots"></span><span class="item__price">229<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Steak Ranch</span><span class="item__dots"></span><span class="item__price">259<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Pepperoni</span><span class="item__dots"></span><span class="item__price">229<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Chicken BBQ</span><span class="item__dots"></span><span class="item__price">229<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Chicken Ranch</span><span class="item__dots"></span><span class="item__price">229<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Super Supreme <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">249<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Seafood Pasta</span><span class="item__dots"></span><span class="item__price">289<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Shrimp Pizza</span><span class="item__dots"></span><span class="item__price">289<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Tuna</span><span class="item__dots"></span><span class="item__price">219<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Hot Dog Pizza</span><span class="item__dots"></span><span class="item__price">219<sup>.95</sup></span></div>
+          <div class="item item--signature"><span class="item__name">Bibo's Pizza <span class="item__badge">Signature</span></span><span class="item__dots"></span><span class="item__price">269<sup>.95</sup></span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ── MAIN COURSES ───────────────────── -->
+    <section class="menu-section" id="main-courses">
+      <div class="section-head">
+        <div class="section-head__icon">🥩</div>
+        <div>
+          <h2 class="section-head__title">Main Courses</h2>
+          <p class="section-head__sub mono">Premium cuts & chef-crafted plates</p>
+        </div>
+      </div>
+
+      <div class="subsection-label">Beef & Grill</div>
+      <div class="items-grid">
+        <div class="item-col">
+          <div class="item item--premium"><span class="item__name">Beef Fillet <span class="item__badge item__badge--gold">Premium</span></span><span class="item__dots"></span><span class="item__price">599<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Emansh Defoe</span><span class="item__dots"></span><span class="item__price">399<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Beef Teriyaki</span><span class="item__dots"></span><span class="item__price">399<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Meat Lovers <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">399<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Refor Meat</span><span class="item__dots"></span><span class="item__price">399<sup>.95</sup></span></div>
+          <div class="item item--premium"><span class="item__name">Rib Eye Steak <span class="item__badge item__badge--gold">Premium</span></span><span class="item__dots"></span><span class="item__price">399<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item"><span class="item__name">Shanghai Meat</span><span class="item__dots"></span><span class="item__price">399<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Waraqa Lahumih</span><span class="item__dots"></span><span class="item__price">399<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Curry Meat</span><span class="item__dots"></span><span class="item__price">399<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Fajita Meat</span><span class="item__dots"></span><span class="item__price">399<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Mix Grill <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">399<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Mesahhab</span><span class="item__dots"></span><span class="item__price">299<sup>.95</sup></span></div>
+        </div>
+      </div>
+
+      <div class="subsection-label" style="margin-top:32px;">Chicken</div>
+      <div class="items-grid">
+        <div class="item-col">
+          <div class="item"><span class="item__name">Fajita Chicken</span><span class="item__dots"></span><span class="item__price">399<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Chicken Grill</span><span class="item__dots"></span><span class="item__price">299<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Mix Cheese Chicken</span><span class="item__dots"></span><span class="item__price">339<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Chicken Country</span><span class="item__dots"></span><span class="item__price">349<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Chicken Curry</span><span class="item__dots"></span><span class="item__price">339<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item"><span class="item__name">Chicken Colorado</span><span class="item__dots"></span><span class="item__price">349<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Double Deep Fried</span><span class="item__dots"></span><span class="item__price">339<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Chicken Parmesan <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">339<sup>.99</sup></span></div>
+          <div class="item"><span class="item__name">Teriyaki Chicken</span><span class="item__dots"></span><span class="item__price">349<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Shanghai Chicken</span><span class="item__dots"></span><span class="item__price">349<sup>.95</sup></span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ── BURGERS ────────────────────────── -->
+    <section class="menu-section" id="burgers">
+      <div class="section-head">
+        <div class="section-head__icon">🍔</div>
+        <div>
+          <h2 class="section-head__title">Burgers</h2>
+          <p class="section-head__sub mono">Hand-pressed, perfectly stacked</p>
+        </div>
+      </div>
+
+      <div class="items-grid">
+        <div class="item-col">
+          <div class="item"><span class="item__name">Burger Classic</span><span class="item__dots"></span><span class="item__price">199<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Burger Half Pounder <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">249<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Burger Hickory</span><span class="item__dots"></span><span class="item__price">249<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Fried Chicken Burger</span><span class="item__dots"></span><span class="item__price">199<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item"><span class="item__name">Grilled Burger</span><span class="item__dots"></span><span class="item__price">199<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Mega Burger</span><span class="item__dots"></span><span class="item__price">199<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Big Tasty Burger <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">199<sup>.99</sup></span></div>
+          <div class="item"><span class="item__name">Mix Burger</span><span class="item__dots"></span><span class="item__price">209<sup>.99</sup></span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ── BREAKFAST & SANDWICHES ─────────── -->
+    <section class="menu-section" id="breakfast">
+      <div class="section-head">
+        <div class="section-head__icon">🥗</div>
+        <div>
+          <h2 class="section-head__title">Breakfast & Sandwiches</h2>
+          <p class="section-head__sub mono">Start your day the BIBOS way — anytime</p>
+        </div>
+      </div>
+
+      <div class="subsection-label">Breakfast</div>
+      <div class="items-grid">
+        <div class="item-col">
+          <div class="item"><span class="item__name">Continental</span><span class="item__dots"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">East Breakfast</span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Omelet</span><span class="item__dots"></span><span class="item__price">79<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Omelet Toast</span><span class="item__dots"></span><span class="item__price">109<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Cheese Omelet</span><span class="item__dots"></span><span class="item__price">119<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Garden Melt</span><span class="item__dots"></span><span class="item__price">99<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item"><span class="item__name">1/4 Fater</span><span class="item__dots"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item item--signature"><span class="item__name">Bibo's Breakfast <span class="item__badge">Signature</span></span><span class="item__dots"></span><span class="item__price">189<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Sausage</span><span class="item__dots"></span><span class="item__price">179<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Hot Dog Mexican</span><span class="item__dots"></span><span class="item__price">189<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Emanih Steak Grill</span><span class="item__dots"></span><span class="item__price">249<sup>.95</sup></span></div>
+        </div>
+      </div>
+
+      <div class="subsection-label" style="margin-top:32px;">Sandwiches</div>
+      <div class="items-grid">
+        <div class="item-col">
+          <div class="item item--popular"><span class="item__name">Club Sandwich <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Croque Monsieur</span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Mix Cheese Sandwich</span><span class="item__dots"></span><span class="item__price">169<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Smoked Turkey</span><span class="item__dots"></span><span class="item__price">149<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Meat Fajita</span><span class="item__dots"></span><span class="item__price">269<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Chicken Fajita</span><span class="item__dots"></span><span class="item__price">239<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item"><span class="item__name">Crispy</span><span class="item__dots"></span><span class="item__price">249<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Shrimp Fajita</span><span class="item__dots"></span><span class="item__price">289<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Miami Sandwich <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">289<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Cordon Bleu</span><span class="item__dots"></span><span class="item__price">249<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Chicken Pane</span><span class="item__dots"></span><span class="item__price">199<sup>.95</sup></span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ── SOUPS, SALADS & APPETIZERS ──────── -->
+    <section class="menu-section" id="soups-salads">
+      <div class="section-head">
+        <div class="section-head__icon">🥣</div>
+        <div>
+          <h2 class="section-head__title">Soups, Salads & Appetizers</h2>
+          <p class="section-head__sub mono">Fresh starts and sharing plates</p>
+        </div>
+      </div>
+
+      <div class="subsection-label">Soups</div>
+      <div class="items-grid">
+        <div class="item-col">
+          <div class="item"><span class="item__name">Orzo</span><span class="item__dots"></span><span class="item__price">69<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Lentil</span><span class="item__dots"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Mushroom Cream</span><span class="item__dots"></span><span class="item__price">115<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item"><span class="item__name">Chicken Cream</span><span class="item__dots"></span><span class="item__price">149<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Chicken Mushroom</span><span class="item__dots"></span><span class="item__price">159<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Seafood Soup</span><span class="item__dots"></span><span class="item__price">239<sup>.95</sup></span></div>
+        </div>
+      </div>
+
+      <div class="subsection-label" style="margin-top:32px;">Appetizers</div>
+      <div class="items-grid">
+        <div class="item-col">
+          <div class="item"><span class="item__name">Bruschetta</span><span class="item__dots"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Fried Mozzarella <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Chicken Strips</span><span class="item__dots"></span><span class="item__price">149<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Texas Combo</span><span class="item__dots"></span><span class="item__price">229<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item"><span class="item__name">West Fries</span><span class="item__dots"></span><span class="item__price">169<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Spring Rolls</span><span class="item__dots"></span><span class="item__price">79<sup>.95</sup></span></div>
+        </div>
+      </div>
+
+      <div class="subsection-label" style="margin-top:32px;">Salads</div>
+      <div class="items-grid">
+        <div class="item-col">
+          <div class="item"><span class="item__name">Green Salad</span><span class="item__dots"></span><span class="item__price">59<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">East Salad</span><span class="item__dots"></span><span class="item__price">139<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Fattoush</span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Greek Salad</span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Tuna Corn Salad</span><span class="item__dots"></span><span class="item__price">159<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Taco Salad</span><span class="item__dots"></span><span class="item__price">199<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item item--popular"><span class="item__name">Chicken Caesar <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">159<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Chef Salad</span><span class="item__dots"></span><span class="item__price">179<sup>.95</sup></span></div>
+          <div class="item item--signature"><span class="item__name">Bibo's Salad <span class="item__badge">Signature</span></span><span class="item__dots"></span><span class="item__price">199<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Seafood Salad</span><span class="item__dots"></span><span class="item__price">249<sup>.95</sup></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DARK SECTION: COFFEE -->
+    <section class="menu-section menu-section--dark" id="coffee">
+      <div class="section-head section-head--light">
+        <div class="section-head__icon">☕</div>
+        <div>
+          <h2 class="section-head__title">Espresso & Coffee</h2>
+          <p class="section-head__sub mono">Specialty beans, trained hands, every cup</p>
+        </div>
+      </div>
+
+      <div class="subsection-label subsection-label--light">Espresso Based</div>
+      <div class="items-grid items-grid--light">
+        <div class="item-col">
+          <div class="item item--light"><span class="item__name">Espresso</span><span class="item__dots item__dots--light"></span><span class="item__price">59<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Espresso Double</span><span class="item__dots item__dots--light"></span><span class="item__price">79<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Macchiato</span><span class="item__dots item__dots--light"></span><span class="item__price">59<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Ristretto</span><span class="item__dots item__dots--light"></span><span class="item__price">89<sup>.95</sup></span></div>
+          <div class="item item--light item--popular-dark"><span class="item__name">Flat White <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots item__dots--light"></span><span class="item__price">89<sup>.95</sup></span></div>
+          <div class="item item--light item--popular-dark"><span class="item__name">Cappuccino <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots item__dots--light"></span><span class="item__price">89<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item item--light item--popular-dark"><span class="item__name">Cafe Latte <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots item__dots--light"></span><span class="item__price">82<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Americano</span><span class="item__dots item__dots--light"></span><span class="item__price">89<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Mocha</span><span class="item__dots item__dots--light"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Nescafe</span><span class="item__dots item__dots--light"></span><span class="item__price">59<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Turkish Coffee</span><span class="item__dots item__dots--light"></span><span class="item__price">79<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Turkish Coffee Double</span><span class="item__dots item__dots--light"></span><span class="item__price">99<sup>.95</sup></span></div>
+        </div>
+      </div>
+
+      <div class="subsection-label subsection-label--light" style="margin-top:32px;">Specialty & Flavoured</div>
+      <div class="items-grid items-grid--light">
+        <div class="item-col">
+          <div class="item item--light"><span class="item__name">Hazelnut Coffee</span><span class="item__dots item__dots--light"></span><span class="item__price">79<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">French Coffee</span><span class="item__dots item__dots--light"></span><span class="item__price">84<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Hot Chocolate</span><span class="item__dots item__dots--light"></span><span class="item__price">109<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Sahlab</span><span class="item__dots item__dots--light"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Hamos El Sham</span><span class="item__dots item__dots--light"></span><span class="item__price">99<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item item--light"><span class="item__name">Apple Cider</span><span class="item__dots item__dots--light"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Orange Cider</span><span class="item__dots item__dots--light"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Hot Butter</span><span class="item__dots item__dots--light"></span><span class="item__price">129<sup>.95</sup></span></div>
+        </div>
+      </div>
+
+      <div class="subsection-label subsection-label--light" style="margin-top:32px;">Tea & Herbal</div>
+      <div class="items-grid items-grid--light">
+        <div class="item-col">
+          <div class="item item--light"><span class="item__name">Tea</span><span class="item__dots item__dots--light"></span><span class="item__price">49<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Tea With Milk</span><span class="item__dots item__dots--light"></span><span class="item__price">79<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Flavored Tea</span><span class="item__dots item__dots--light"></span><span class="item__price">79<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Green Tea</span><span class="item__dots item__dots--light"></span><span class="item__price">49<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item item--light"><span class="item__name">Earl Gray Tea</span><span class="item__dots item__dots--light"></span><span class="item__price">69<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Herbs</span><span class="item__dots item__dots--light"></span><span class="item__price">59<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Herbal Mix</span><span class="item__dots item__dots--light"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item item--light"><span class="item__name">Herbal Plus</span><span class="item__dots item__dots--light"></span><span class="item__price">119<sup>.95</sup></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── JUICES & COCKTAILS ─────────────── -->
+    <section class="menu-section" id="juices">
+      <div class="section-head">
+        <div class="section-head__icon">🍹</div>
+        <div>
+          <h2 class="section-head__title">Fresh Juices & Cocktails</h2>
+          <p class="section-head__sub mono">Cold-pressed, blended to order</p>
+        </div>
+      </div>
+
+      <div class="subsection-label">Fresh Juices</div>
+      <div class="items-grid">
+        <div class="item-col">
+          <div class="item"><span class="item__name">Mango</span><span class="item__dots"></span><span class="item__price">109<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Strawberry <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Guava</span><span class="item__dots"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Orange</span><span class="item__dots"></span><span class="item__price">109<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Banana Milk</span><span class="item__dots"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Kiwi</span><span class="item__dots"></span><span class="item__price">109<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Avocado</span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Lemon</span><span class="item__dots"></span><span class="item__price">89<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item item--popular"><span class="item__name">Lemon Mint <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Watermelon</span><span class="item__dots"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Orange Carrot</span><span class="item__dots"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Guava Mint</span><span class="item__dots"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Pomegranate</span><span class="item__dots"></span><span class="item__price">99<sup>.95</sup></span></div>
+        </div>
+      </div>
+
+      <div class="subsection-label" style="margin-top:32px;">Cocktails & Specials</div>
+      <div class="items-grid">
+        <div class="item-col">
+          <div class="item"><span class="item__name">Detox</span><span class="item__dots"></span><span class="item__price">119<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Florida</span><span class="item__dots"></span><span class="item__price">119<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Pina Colada <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Power</span><span class="item__dots"></span><span class="item__price">139<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Mango Tango</span><span class="item__dots"></span><span class="item__price">109<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item"><span class="item__name">Sunshine</span><span class="item__dots"></span><span class="item__price">139<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Pure Power</span><span class="item__dots"></span><span class="item__price">139<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Mojito <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">109<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Golden</span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ── SOFT DRINKS & DESSERTS ─────────── -->
+    <section class="menu-section" id="drinks-desserts">
+      <div class="section-head">
+        <div class="section-head__icon">🍰</div>
+        <div>
+          <h2 class="section-head__title">Soft Drinks & Desserts</h2>
+          <p class="section-head__sub mono">The perfect ending to your BIBOS experience</p>
+        </div>
+      </div>
+
+      <div class="subsection-label">Soft Drinks</div>
+      <div class="items-grid">
+        <div class="item-col">
+          <div class="item"><span class="item__name">Mineral Water</span><span class="item__dots"></span><span class="item__price">19<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Spiro Spathis</span><span class="item__dots"></span><span class="item__price">49<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Soda Water</span><span class="item__dots"></span><span class="item__price">69<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">V7 Can</span><span class="item__dots"></span><span class="item__price">59<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Brill</span><span class="item__dots"></span><span class="item__price">69<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item"><span class="item__name">Red Bull</span><span class="item__dots"></span><span class="item__price">69<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Cherry Cola <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">99<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Pineapple Mint Soda</span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+        </div>
+      </div>
+
+      <div class="subsection-label" style="margin-top:32px;">Desserts</div>
+      <div class="items-grid">
+        <div class="item-col">
+          <div class="item"><span class="item__name">Ice Cream Ball</span><span class="item__dots"></span><span class="item__price">69<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Mix Ice Cream</span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Fruit Salad</span><span class="item__dots"></span><span class="item__price">79<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Om Ali</span><span class="item__dots"></span><span class="item__price">79<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Pancake</span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Waffle</span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Banana Split <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">199<sup>.95</sup></span></div>
+        </div>
+        <div class="item-col">
+          <div class="item item--popular"><span class="item__name">Cheese Cake <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">149<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Molten Nutella <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">139<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Molten Chocolate <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">139<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Brown Cake</span><span class="item__dots"></span><span class="item__price">119<sup>.95</sup></span></div>
+          <div class="item"><span class="item__name">Nutella Tajen</span><span class="item__dots"></span><span class="item__price">139<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Lotus Madness <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+          <div class="item item--popular"><span class="item__name">Oreo Madness <span class="item__badge item__badge--pop">Popular</span></span><span class="item__dots"></span><span class="item__price">129<sup>.95</sup></span></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER CTA -->
+  <div class="menu-footer-cta">
+    <div class="menu-footer-cta__inner">
+      <div>
+        <h3>Ready to dine?</h3>
+        <p class="mono">Open 24 hours · 010 1155 1565 · Waslet Dahshur, Sheikh Zayed</p>
+      </div>
+      <div class="menu-footer-cta__btns">
+        <a href="tel:+201011551565" class="btn btn--gold">Call to Reserve</a>
+        <a href="index.html" class="btn btn--ghost">Back to Home</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="menu.js"></script>
+</body>
+</html>

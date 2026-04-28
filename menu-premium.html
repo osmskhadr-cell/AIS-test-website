@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — BIBOS Restaurant & Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="menu-premium.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+  <!-- ── BACKGROUND ──────────────────────── -->
+  <canvas id="pm-canvas"></canvas>
+  <div class="glow-orb" style="width:700px;height:700px;top:-250px;left:-200px;background:radial-gradient(circle,rgba(220,20,60,.22) 0%,transparent 70%);--dur:5s;--delay:0s;"></div>
+  <div class="glow-orb" style="width:500px;height:500px;bottom:15%;right:-150px;background:radial-gradient(circle,rgba(220,20,60,.18) 0%,transparent 70%);--dur:7s;--delay:-2s;"></div>
+  <div class="glow-orb" style="width:400px;height:400px;top:45%;left:55%;background:radial-gradient(circle,rgba(232,184,0,.12) 0%,transparent 70%);--dur:6s;--delay:-4s;"></div>
+
+  <!-- ── NAV ─────────────────────────────── -->
+  <nav id="pm-nav">
+    <div class="pm-nav__inner">
+      <a href="index.html" style="display:flex;flex-direction:column;line-height:1;">
+        <span class="pm-nav__logo-name">BIBOS</span>
+        <span class="pm-nav__logo-sub">Restaurant & Café</span>
+      </a>
+
+      <div class="pm-nav__links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Classic Menu</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+
+      <button class="btn btn-crimson" onclick="openModal()" style="font-size:.76rem;padding:11px 24px;">
+        Order Now
+      </button>
+
+      <button class="pm-nav__burger" id="pm-burger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="pm-mobile-menu" id="pm-mobile">
+    <a href="index.html" onclick="closeMobile()">Home</a>
+    <a href="menu.html" onclick="closeMobile()">Classic Menu</a>
+    <a href="index.html#contact" onclick="closeMobile()">Contact</a>
+    <button class="btn btn-crimson" onclick="openModal();closeMobile();" style="margin-top:16px;">Order Now</button>
+  </div>
+
+  <!-- ── HERO ────────────────────────────── -->
+  <section class="pm-hero">
+    <div style="position:relative;z-index:1;max-width:680px;">
+      <div class="pm-hero__emoji">🍽️</div>
+      <p class="pm-hero__eyebrow">EST. 2024 · Sheikh Zayed, Cairo</p>
+      <h1 class="pm-hero__title">BIBOS</h1>
+      <p class="pm-hero__tagline">Restaurant & Café</p>
+
+      <div class="pm-hero__rating">
+        <span class="pm-hero__stars">★★★★★</span>
+        <span class="pm-hero__score">4.8</span>
+        <span class="pm-hero__reviews">55 Google Reviews</span>
+      </div>
+
+      <p class="pm-hero__desc">
+        Where Cairo's finest flavours meet handcrafted coffee in an atmosphere of understated luxury.
+      </p>
+
+      <div class="pm-hero__actions">
+        <button class="btn btn-crimson" onclick="openModal()">🍽️ &nbsp;Order Now</button>
+        <button class="btn btn-ghost" onclick="document.getElementById('pm-cat-nav').scrollIntoView({behavior:'smooth'})">
+          Browse Menu &darr;
+        </button>
+      </div>
+    </div>
+
+    <div class="pm-hero__scroll">
+      <span>Scroll</span>
+      <div class="pm-hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── STATS ────────────────────────────── -->
+  <div class="pm-stats">
+    <div class="pm-stats__inner">
+      <div class="pm-stat">
+        <div class="pm-stat__num">4.8<em>★</em></div>
+        <div class="pm-stat__label">Google Rating</div>
+      </div>
+      <div class="pm-stat">
+        <div class="pm-stat__num">24<em>H</em></div>
+        <div class="pm-stat__label">Always Open</div>
+      </div>
+      <div class="pm-stat">
+        <div class="pm-stat__num">3<b>+</b></div>
+        <div class="pm-stat__label">Branches</div>
+      </div>
+      <div class="pm-stat">
+        <div class="pm-stat__num">100<b>+</b></div>
+        <div class="pm-stat__label">Menu Items</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── CATEGORY NAV ─────────────────────── -->
+  <div id="pm-cat-nav">
+    <div class="pm-cat-nav__inner">
+      <button class="pm-cat-btn active" data-id="sec-pasta">
+        <span class="icon">🍕</span><span class="label">Pasta & Pizza</span>
+      </button>
+      <button class="pm-cat-btn" data-id="sec-mains">
+        <span class="icon">🥩</span><span class="label">Main Courses</span>
+      </button>
+      <button class="pm-cat-btn" data-id="sec-burgers">
+        <span class="icon">🍔</span><span class="label">Burgers</span>
+      </button>
+      <button class="pm-cat-btn" data-id="sec-breakfast">
+        <span class="icon">🥗</span><span class="label">Breakfast</span>
+      </button>
+      <button class="pm-cat-btn" data-id="sec-soups">
+        <span class="icon">🥣</span><span class="label">Soups & Salads</span>
+      </button>
+      <button class="pm-cat-btn" data-id="sec-coffee">
+        <span class="icon">☕</span><span class="label">Coffee</span>
+      </button>
+      <button class="pm-cat-btn" data-id="sec-juices">
+        <span class="icon">🍹</span><span class="label">Juices</span>
+      </button>
+      <button class="pm-cat-btn" data-id="sec-desserts">
+        <span class="icon">🍰</span><span class="label">Desserts</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ── MENU SECTIONS (JS-rendered) ────── -->
+  <main id="pm-menu-body"></main>
+
+  <!-- ── FOOTER CTA ───────────────────────── -->
+  <div class="pm-footer-cta">
+    <p style="font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(220,20,60,.7);margin-bottom:12px;">Ready to Dine?</p>
+    <h2>Place Your Order Now</h2>
+    <p>Open 24 Hours · Waslet Dahshur, Plaza Mall · 010 1155 1565</p>
+    <div class="pm-footer-cta__btns">
+      <button class="btn btn-crimson" onclick="openModal()">🍽️ &nbsp;Order Now</button>
+      <a href="tel:+201011551565" class="btn btn-ghost">📞 &nbsp;010 1155 1565</a>
+      <a href="index.html" class="btn btn-ghost">← &nbsp;Back to Home</a>
+    </div>
+  </div>
+
+  <!-- ── ORDER MODAL ──────────────────────── -->
+  <div id="pm-modal">
+    <div class="pm-modal__backdrop" onclick="closeModal()"></div>
+    <div class="pm-modal__box">
+      <button class="pm-modal__close" onclick="closeModal()">✕</button>
+
+      <p class="pm-modal__eyebrow">BIBOS Restaurant & Café</p>
+      <h2 class="pm-modal__title">How would you like to order?</h2>
+      <p class="pm-modal__sub">Choose your preferred dining option below</p>
+
+      <div class="pm-modal__options">
+        <div class="pm-option pm-option--dinein" onclick="selectOrder('dinein')">
+          <span class="pm-option__emoji">🍽️</span>
+          <h3 class="pm-option__title">Dine-In</h3>
+          <p class="pm-option__desc">Order directly to your table. Enjoy the full BIBOS experience in our space.</p>
+          <span class="pm-option__cta">Order to Table &rarr;</span>
+        </div>
+
+        <div class="pm-option pm-option--pickup" onclick="selectOrder('pickup')">
+          <span class="pm-option__emoji">🛍️</span>
+          <h3 class="pm-option__title">Pickup</h3>
+          <p class="pm-option__desc">Call ahead and collect at your preferred BIBOS branch. Fast and easy.</p>
+          <span class="pm-option__cta">Order Ahead &rarr;</span>
+        </div>
+
+        <div class="pm-option pm-option--delivery" onclick="selectOrder('delivery')">
+          <span class="pm-option__emoji">🚚</span>
+          <h3 class="pm-option__title">Delivery</h3>
+          <p class="pm-option__desc">Get BIBOS delivered straight to your door. Fresh, fast, unforgettable.</p>
+          <span class="pm-option__cta">Order Delivery &rarr;</span>
+        </div>
+      </div>
+
+      <div class="pm-modal__phone">
+        <p style="margin-bottom:8px;">Or call us directly</p>
+        <a href="tel:+201011551565">📞 &nbsp;010 1155 1565</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── TOAST ────────────────────────────── -->
+  <div id="pm-toast">
+    <span class="toast-icon"></span>
+    <div>
+      <div class="toast-title"></div>
+      <div class="toast-sub"></div>
+    </div>
+  </div>
+
+  <script src="menu-premium.js" defer></script>
+</body>
+</html>
