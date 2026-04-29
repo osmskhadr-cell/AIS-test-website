@@ -3,7 +3,7 @@ import { LiquidButton } from "@/components/ui/liquid-glass-button"
 import { ContainerScroll } from "@/components/ui/container-scroll-animation"
 import Image from "next/image"
 
-export default function DemoOne() {
+export default function Home() {
   return (
     <div className="relative flex w-full flex-col items-center justify-center overflow-hidden">
       {/* Full-screen WebGL background shader */}
